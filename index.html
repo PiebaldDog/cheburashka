@@ -287,7 +287,7 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 [hidden] { display: none !important; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scrollbar-gutter: stable; }
 
 body {
   font-family: var(--font-body);
@@ -829,7 +829,10 @@ section { scroll-margin-top: calc(var(--header-h) + 16px); }
   transition: transform .4s cubic-bezier(.22,.8,.36,1);
   max-height: calc(100vh - 40px);
   overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
 }
+.modal-card::-webkit-scrollbar { display: none; }
 .modal.open .modal-card { transform: translateY(0) scale(1); }
 
 .modal-close {
@@ -962,6 +965,8 @@ body.modal-open { overflow: hidden; }
   .cd-cell { min-width: 62px; padding: 12px 8px; }
   .cd-cell b { font-size: 21px; }
   .card { padding: 24px 22px; }
+  .modal { padding: 14px; }
+  .modal-card { padding: 28px 20px; }
   .price-cta .btn-xl { font-size: 16px; padding: 18px 24px; }
 }
 
@@ -1001,9 +1006,9 @@ body.modal-open { overflow: hidden; }
 }
 @keyframes confetti-fall {
   0%   { top: -14px; opacity: 0; transform: rotate(0deg) translateX(0); }
-  12%  { opacity: .9; }
-  50%  { opacity: .9; }
-  100% { top: 106%; opacity: .85; transform: rotate(640deg) translateX(var(--cx, 0)); }
+  12%  { opacity: .5; }
+  50%  { opacity: .5; }
+  100% { top: 106%; opacity: .45; transform: rotate(640deg) translateX(var(--cx, 0)); }
 }
 
 /* ---------- Лёгкая загрузка: тяжёлые фоновые анимации — после загрузки ---------- */
@@ -1199,6 +1204,7 @@ body.modal-open .sticky-cta { display: none; }
       <nav class="site-nav" id="siteNav">
         <a href="#problems">Проблемы</a>
         <a href="#solution">Как мы решаем</a>
+        <a href="#teachers">Преподаватели</a>
         <a href="#reviews">Отзывы</a>
         <a href="#faq">Вопросы</a>
         <a href="#price">Тариф</a>
