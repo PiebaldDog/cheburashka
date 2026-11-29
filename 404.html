@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="theme-color" content="#E6A23C" />
+  <title>Страница не найдена — Онлайн-школа «Чебурашка»</title>
+  <meta name="description" content="Ой! Страница убежала на перемену. Вернитесь на главную онлайн-школы «Чебурашка»." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .nf {
+      position: relative;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 80px 20px 64px;
+      overflow: hidden;
+    }
+
+    .nf-rays {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      right: -180px;
+      top: -260px;
+      border-radius: 50%;
+      opacity: .35;
+      pointer-events: none;
+      background: repeating-conic-gradient(from 0deg, var(--secondary) 0deg 7deg, transparent 7deg 14deg);
+    }
+
+    .nf-card {
+      position: relative;
+      width: min(760px, 100%);
+      padding: clamp(28px, 5vw, 56px);
+      text-align: center;
+      background: var(--glass-strong);
+      border: 2px solid var(--ink);
+      border-radius: 26px 26px 10px 10px;
+      box-shadow: var(--shadow);
+    }
+
+    .nf-eyebrow {
+      display: inline-block;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .4px;
+      color: var(--ink);
+      background: var(--secondary);
+      border: 2px solid var(--ink);
+      border-radius: 14px 14px 6px 6px;
+      box-shadow: 3px 3px 0 var(--ink);
+      rotate: -2deg;
+    }
+
+    .nf h1 {
+      margin: 22px 0 14px;
+      font-family: var(--font-display);
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.08;
+      letter-spacing: -.02em;
+    }
+
+    .nf-lead {
+      max-width: 48ch;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: clamp(16px, 1.6vw, 19px);
+    }
+
+    .nf-ill {
+      width: min(300px, 76vw);
+      height: auto;
+      margin: 26px auto 18px;
+      animation: nf-hop 2.4s ease-in-out infinite;
+      transform-origin: 50% 90%;
+    }
+
+    .nf-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .nf-link {
+      align-self: center;
+      font-weight: 800;
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .nf-note {
+      margin-top: 22px;
+      font-size: 13.5px;
+      color: var(--soft);
+    }
+
+    @keyframes nf-hop {
+      0%, 100% { transform: translateY(0) rotate(-1deg); }
+      50% { transform: translateY(-10px) rotate(1deg); }
+    }
+
+    @media (max-width: 560px) {
+      .nf { padding: 56px 14px 44px; }
+      .nf-card {
+        padding: 26px 18px;
+        border-radius: 22px 22px 8px 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .nf-ill { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <main class="nf" id="main" tabindex="-1">
+    <div class="nf-rays" aria-hidden="true"></div>
+
+    <div class="nf-card">
+      <span class="nf-eyebrow">Ой! Ошибка 404</span>
+
+      <h1>Страница убежала<br />на перемену</h1>
+
+      <p class="nf-lead">
+        Кажется, этот адрес вышел из класса и не вернулся. Ничего страшного:
+        уроки на месте — просто начните с главной.
+      </p>
+
+      <svg class="nf-ill" viewBox="0 0 300 220" role="img" aria-labelledby="nfIllTitle nfIllDesc">
+        <title id="nfIllTitle">Весёлая страничка с ножками убегает</title>
+        <desc id="nfIllDesc">Белый лист с восклицательным знаком, глазами, улыбкой, руками и ногами; за ним остались следы.</desc>
+
+        <!-- следы -->
+        <g fill="var(--orange-soft)" opacity=".9">
+          <ellipse cx="42" cy="196" rx="15" ry="6" transform="rotate(-18 42 196)" />
+          <ellipse cx="78" cy="184" rx="15" ry="6" transform="rotate(-18 78 184)" />
+          <ellipse cx="252" cy="176" rx="15" ry="6" transform="rotate(14 252 176)" />
+        </g>
+
+        <!-- линии движения -->
+        <g stroke="var(--ink)" stroke-width="4" stroke-linecap="round" opacity=".55">
+          <path d="M34 74h22" />
+          <path d="M26 92h16" />
+          <path d="M40 110h24" />
+        </g>
+
+        <!-- жёсткая тень -->
+        <rect x="92" y="40" width="126" height="132" rx="10"
+              fill="var(--ink)" transform="rotate(-5 155 106)" />
+
+        <!-- лист -->
+        <g transform="rotate(-5 155 106)">
+          <path d="M92 40h94l32 32v100a10 10 0 0 1-10 10H92a10 10 0 0 1-10-10V50a10 10 0 0 1 10-10z"
+                fill="var(--surface)" stroke="var(--ink)" stroke-width="4" />
+          <path d="M186 40v32h32" fill="var(--accent-soft)" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round" />
+
+          <!-- строчки "текста" -->
+          <g stroke="var(--line)" stroke-width="4" stroke-linecap="round" opacity=".45">
+            <path d="M104 86h60" />
+            <path d="M104 100h78" />
+            <path d="M104 114h48" />
+          </g>
+
+          <!-- глаза и улыбка -->
+          <g fill="var(--ink)">
+            <circle cx="120" cy="134" r="6" />
+            <circle cx="158" cy="134" r="6" />
+          </g>
+          <path d="M124 148q15 14 30 0" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" />
+
+          <!-- восклицательный знак -->
+          <circle cx="196" cy="132" r="22" fill="var(--cta)" stroke="var(--ink)" stroke-width="4" />
+          <path d="M196 120v13" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" />
+          <circle cx="196" cy="142" r="3.6" fill="var(--ink)" />
+        </g>
+
+        <!-- ручки -->
+        <g fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round">
+          <path d="M84 120q-18 4-22 20" />
+          <path d="M224 112q18 2 24 18" />
+        </g>
+
+        <!-- ножки и ботинки -->
+        <g fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M126 178v22l-14 8" />
+          <path d="M176 176v24l14 8" />
+          <path d="M104 208h18" />
+          <path d="M186 208h18" />
+        </g>
+      </svg>
+
+      <div class="nf-actions">
+        <a class="btn btn-primary" href="index.html">На главную</a>
+        <a class="nf-link" href="index.html#price">Посмотреть тариф</a>
+      </div>
+
+      <p class="nf-note">Если вы пришли по старой ссылке — просто начните с главной. Мы уже починили оценку.</p>
+    </div>
+  </main>
+</body>
+</html>

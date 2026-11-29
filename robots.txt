@@ -1,0 +1,6 @@
+# Основная страница открыта для обхода, чтобы поисковики видели meta robots=noindex.
+# Вспомогательные витрины закрыты от обхода.
+User-agent: *
+Allow: /
+Disallow: /preview.html
+Disallow: /design-preview/
