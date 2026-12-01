@@ -992,7 +992,7 @@ html:not(.is-loaded) .hero-bubbles i { animation-play-state: paused; }
 /* ---------- Доступность ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .blob, .blob::after, .float-pill, .eyebrow::before, .live-dot::before, .hero-bubbles i { animation: none !important; }
+  .blob, .blob::after, .float-pill, .eyebrow::before, .live-dot::before, .hero-bubbles i, .sun-rays { animation: none !important; }
   .js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
   .js .bar-track i { width: var(--w) !important; }
   .btn, .card { transition: none !important; }
@@ -1164,6 +1164,10 @@ body.modal-open .sticky-cta { display: none; }
   width: 600px; height: 600px; right: -170px; top: -280px;
   border-radius: 50%; opacity: .40;
   background: repeating-conic-gradient(from 0deg, var(--secondary) 0deg 7deg, transparent 7deg 14deg);
+  animation: sun-spin 240s linear infinite;
+}
+@keyframes sun-spin {
+  to { rotate: 360deg; }
 }
 @media (min-width: 901px) {
   .hero::before { display: none; }
@@ -1253,11 +1257,11 @@ body.modal-open .sticky-cta { display: none; }
   <!-- Декоративный фон: градиент, солнечные лучи и параллакс-блобы -->
   <div class="bg" aria-hidden="true">
     <div class="bg-grad"></div>
-    <div class="blob blob-1" data-parallax="0.10"></div>
+    <div class="blob blob-1"></div>
     <div class="blob blob-2" data-parallax="0.16"></div>
     <div class="blob blob-3" data-parallax="0.07"></div>
     <div class="blob blob-4" data-parallax="0.20"></div>
-    <div class="sun-rays" data-parallax="0.10"></div>
+    <div class="sun-rays"></div>
     <div class="bg-dots"></div>
   </div>
 
